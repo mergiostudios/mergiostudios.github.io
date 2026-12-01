@@ -102,7 +102,7 @@
   var domanda = document.querySelector('.domanda');
   if (domanda) {
     var DOMANDE = [
-      '…lascerebbe un messaggio in «visto» per tre giorni?',
+      '…risponde ai messaggi dopo tre giorni?',
       '…sopravviverebbe meno a lungo in un film horror?',
       '…mangerebbe l’ultima fetta di pizza senza chiedere?',
       '…scoppierebbe a ridere nel momento meno adatto?',

@@ -269,13 +269,12 @@ details p { padding: 0 0 20px; max-width: 40em; }
 .minigiochi strong { display: block; font-weight: 800; font-size: 21px; }
 @media (max-width: 700px) { .minigiochi { grid-template-columns: 1fr; } }
 .pacchetti { display: grid; gap: 14px; }
-.pacchetti ul { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.pacchetti ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 .pacchetto { --carta-pacchetto: var(--notte-2); --scritta: #fff; border-radius: 20px; padding: 14px 14px 13px; background: var(--carta-pacchetto); color: var(--scritta); display: grid; gap: 2px; align-content: start; box-shadow: 0 6px 0 rgba(0, 0, 0, .28); }
 .pacchetto svg { width: 30px; height: 30px; margin-bottom: 8px; }
 .pacchetto strong { font-weight: 800; font-size: 19px; line-height: 1.15; }
 .pacchetto small { font-weight: 600; font-size: 14px; line-height: 1.25; opacity: .85; }
 .pacchetto.base { --carta-pacchetto: var(--rana); --scritta: #1B2A00; }
-.pacchetto.natale { --carta-pacchetto: #D8342C; }
 .pacchetto.nerd { --carta-pacchetto: #3D5BF5; }
 .pacchetto.matti { --carta-pacchetto: var(--ambra); --scritta: #2A1B00; }
 .pacchetto.coppie { --carta-pacchetto: var(--rosa); --scritta: #2A0A1C; }
@@ -290,8 +289,8 @@ details p { padding: 0 0 20px; max-width: 40em; }
 .pacchetto.spicy p { font-size: 17px; line-height: 1.4; font-weight: 600; max-width: 30em; text-wrap: pretty; }
 @keyframes guizza { from { transform: scale(1) rotate(-4deg); } to { transform: scale(1.1, 1.16) rotate(4deg); } }
 @keyframes brace { from { box-shadow: 0 8px 0 #5E0A26, 0 0 30px rgba(255, 90, 31, .3); } to { box-shadow: 0 8px 0 #5E0A26, 0 0 62px rgba(255, 110, 40, .65); } }
-@media (max-width: 900px) { .pacchetti ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (max-width: 520px) { .pacchetti ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } .pacchetti ul .base { grid-column: 1 / -1; } }
+@media (max-width: 900px) { .pacchetti ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .pacchetti ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .con-rana { display: grid; grid-template-columns: minmax(0, 1fr) clamp(120px, 20vw, 230px); gap: clamp(20px, 4vw, 56px); align-items: center; }
 @media (max-width: 640px) { .con-rana { grid-template-columns: 1fr; } .con-rana img { width: 150px; } }
 
