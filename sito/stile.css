@@ -254,6 +254,10 @@ details p { padding: 0 0 20px; max-width: 40em; }
 .testa-rana .titolone .l2 { color: var(--lavanda); } .testa-rana .titolone .l3 { color: var(--rosa); }
 .testa-rana .sommario { margin-top: 22px; }
 .testa-rana .tasti { margin-top: 28px; }
+.avviso-iphone { margin-top: 20px; max-width: 34em; display: flex; gap: 12px; align-items: flex-start; padding: 14px 18px; border-radius: 16px; background: var(--notte-2); box-shadow: inset 0 0 0 1.5px rgba(230, 222, 255, .28); font-size: 17px; line-height: 1.45; color: var(--lavanda); }
+.avviso-iphone svg { width: 24px; height: 24px; flex: none; margin-top: 1px; color: var(--rana); }
+.avviso-iphone strong { color: #fff; font-weight: 800; }
+.avviso-iphone a { color: var(--rana); font-weight: 800; text-underline-offset: 3px; white-space: nowrap; }
 @media (max-width: 900px) { .testa-rana { grid-template-columns: 1fr; } .testa-rana .scena-rana { max-width: 420px; } }
 .domanda { background: var(--lavanda); color: var(--notte); border-radius: 28px; padding: clamp(22px, 3vw, 36px); display: grid; gap: 18px; position: relative; box-shadow: 0 10px 0 var(--rosa); }
 .domanda .chi { font-weight: 800; font-size: 20px; color: #B02A72; }
