@@ -6,7 +6,7 @@
      Quando un gioco esce in produzione sul Play Store, basta mettere  pubblicato: true  qui sotto:
      tutti i tasti di quel gioco, in tutte le pagine, diventano «Scaricalo dal Play Store» con il link giusto. */
   var NEGOZIO = {
-    sintonizzati: { pubblicato: false, url: 'https://play.google.com/store/apps/details?id=it.mergiostudios.sintonizzati' },
+    sintonizzati: { pubblicato: true, url: 'https://play.google.com/store/apps/details?id=it.mergiostudios.sintonizzati' },
     chidinoi: { pubblicato: true, url: 'https://play.google.com/store/apps/details?id=com.mergiostudios.chidinoi' }
   };
   document.querySelectorAll('[data-negozio]').forEach(function (t) {
